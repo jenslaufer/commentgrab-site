@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>Privacy Policy — CommentGrab</title>
+  <style>
+    :root { --ink:#1b1f23; --accent:#c4302b; --paper:#fbfaf8; --muted:#5f6b74; --line:#e5e2dc; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink);
+      font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      -webkit-font-smoothing:antialiased; }
+    .wrap { max-width:720px; margin:0 auto; padding:48px 24px 80px; }
+    header { border-bottom:2px solid var(--accent); padding-bottom:16px; margin-bottom:8px; }
+    h1 { font-size:1.6rem; margin:0 0 4px; letter-spacing:-.01em; }
+    .stamp { display:inline-block; font-weight:700; color:var(--accent);
+      border:2px solid var(--accent); border-radius:6px; padding:2px 8px; font-size:.8rem;
+      transform:rotate(-3deg); margin-bottom:12px; }
+    .date { color:var(--muted); font-size:.9rem; margin:0; }
+    h2 { font-size:1.1rem; margin:32px 0 8px; color:var(--accent); }
+    p, li { color:var(--ink); }
+    ul { padding-left:1.2em; }
+    li { margin:6px 0; }
+    a { color:var(--accent); }
+    strong { color:var(--ink); }
+    footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line);
+      color:var(--muted); font-size:.85rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="stamp">CommentGrab</span>
+      <h1>Privacy Policy</h1>
+      <p class="date">Last updated: 30 July 2026</p>
+    </header>
+
+    <p>CommentGrab is a browser extension by Jens Laufer. This policy describes
+    what the extension does with data.</p>
+
+    <h2>Data collection</h2>
+    <p>CommentGrab does <strong>not</strong> collect, transmit, store off-device,
+    or sell any personal data. All processing happens locally in your browser.
+    The CSV file it produces is created on your device and never leaves it. There
+    is no CommentGrab server, no account and no sign-up.</p>
+
+    <h2>What the extension reads</h2>
+    <p>When you click the &ldquo;Export comments&rdquo; button on a YouTube watch
+    page, CommentGrab reads the comment feed of <strong>that video</strong>, using
+    your own browser session, and writes the result to a CSV file you download. It
+    performs no action on your behalf: it does not post, reply, like, subscribe or
+    modify anything on YouTube.</p>
+    <p>Comment data is public information already displayed on the page you are
+    viewing. It is held in memory only for the duration of the export and is
+    written solely into your local file.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>activeTab</strong> — grants temporary access to the YouTube tab
+      you are on when you start an export, so the extension can read that video's
+      comments.</li>
+      <li><strong>storage</strong> — stores your license state and two local
+      counters (how often the free-tier limit was reached and how often the
+      upgrade button was clicked) locally in your browser. No personal data is
+      stored.</li>
+      <li><strong>downloads</strong> — saves the generated CSV file to your
+      computer.</li>
+      <li><strong>Access to www.youtube.com</strong> — reads the comment feed of
+      the video you are currently watching, during an export you started. No other
+      site is read.</li>
+    </ul>
+
+    <h2>Payments</h2>
+    <p>Pro licenses are handled by ExtensionPay (extensionpay.com), with payment
+    processed by Stripe. The extension only ever learns <em>whether</em> a license
+    is active. Their handling of your payment data is governed by ExtensionPay's
+    and Stripe's own privacy policies.</p>
+
+    <h2>Remote code</h2>
+    <p>None. All code ships inside the extension package; nothing is fetched and
+    executed at runtime.</p>
+
+    <h2>Analytics</h2>
+    <p>None. The extension contains no analytics, no tracking pixel and no
+    telemetry.</p>
+
+    <h2>Contact</h2>
+    <p>Jens Laufer — <a href="mailto:jenslaufer@gmail.com">jenslaufer@gmail.com</a></p>
+
+    <footer>
+      CommentGrab — export and scrape YouTube comments to CSV.
+    </footer>
+  </div>
+</body>
+</html>
